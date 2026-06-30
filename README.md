@@ -1,4 +1,4 @@
-# deemwar-products/homebrew-tap
+# deemwar-products/homebrew-oss
 
 Homebrew formulae for [deemwar](https://deemwar.com/contact) open-source tools.
 
@@ -7,7 +7,7 @@ Homebrew formulae for [deemwar](https://deemwar.com/contact) open-source tools.
 Narrated, captioned terminal demos from a tiny script.
 
 ```sh
-brew install deemwar-products/tap/termreel
+brew install deemwar-products/oss/termreel
 ```
 
 `init` and `compile` work out of the box. Rendering the `.mp4` (`termreel build`)
